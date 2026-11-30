@@ -15,7 +15,7 @@ export function buildServer(config: AppConfig): { server: McpServer; enabled: st
   const policy = new SecurityPolicy(config.security);
   const client = new AdbClient(config.connection);
 
-  const server = new McpServer({ name: "mcp-android", version: "0.2.0" });
+  const server = new McpServer({ name: "mcp-android", version: "0.2.1" });
   const confirmer = makeConfirmer(server, {
     name: "mcp-android",
     requireHuman: config.security.requireHumanApproval,
