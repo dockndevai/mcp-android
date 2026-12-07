@@ -11,6 +11,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Dependencies: bumped `@types/node` 22.20.5 -> 22.20.7 and `vitest` 5.0.4 -> 5.1.2 (in-range patch/minor).
 - This absorbs Dependabot PR #6 (`hono` 4.13.13 -> 4.13.21) and PR #7 (`@hono/node-server` 2.1.5 -> 2.1.11), which auto-close.
 - CI: bumped `actions/checkout` from `v4` to `v7` in `registry-publish.yml` to match the pin already used in the rest of the workflows.
+- Security: fixed 1 critical advisory in the transitive `cross-spawn` dependency via `npm audit fix` (`cross-spawn` 7.0.6 -> 7.1.2): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f. `npm audit` is now clean (0 vulnerabilities).
+- `npm outdated` shows `@types/node` (22.20.7) and `typescript` (5.9.3) already at their wanted version; `latest` (26.6.11 / 7.0.2) is a new major for each, so neither was bumped. No open Dependabot PRs; GitHub Actions pins unchanged (already current).
 
 ## [0.2.0] - 2026-11-11
 
