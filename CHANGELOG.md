@@ -14,6 +14,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Security: fixed 1 critical advisory in the transitive `cross-spawn` dependency via `npm audit fix` (`cross-spawn` 7.0.6 -> 7.1.2): GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f. `npm audit` is now clean (0 vulnerabilities).
 - `npm outdated` shows `@types/node` (22.20.7) and `typescript` (5.9.3) already at their wanted version; `latest` (26.6.11 / 7.0.2) is a new major for each, so neither was bumped. No open Dependabot PRs; GitHub Actions pins unchanged (already current).
 
+### Maintenance — 2026-12-14
+- Weekly dependency/security maintenance: bumped `@types/node` 22.20.7 -> 22.20.8 and `tsx` 4.19.2 -> 4.23.16 (in-range patch).
+- `npm audit` (prod/moderate+ and full/high+) reported 0 vulnerabilities before and after; no fixes needed.
+- No open Dependabot PRs; GitHub Actions pins unchanged (already current, `v7`/`v4`).
+- Left for human: `typescript` 5.9.3 -> 7.0.2 and `@types/node` 22.x -> 26.x are both new majors and were not taken.
+
 ## [0.2.0] - 2026-11-11
 
 ### Security
