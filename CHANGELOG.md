@@ -20,6 +20,13 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - No open Dependabot PRs; GitHub Actions pins unchanged (already current, `v7`/`v4`).
 - Left for human: `typescript` 5.9.3 -> 7.0.2 and `@types/node` 22.x -> 26.x are both new majors and were not taken.
 
+### Maintenance — 2026-12-21
+- Weekly dependency/security maintenance: `npm audit --omit=dev --audit-level=moderate` and `npm audit --audit-level=high` both reported 0 vulnerabilities before and after; no fixes needed.
+- Bumped `@modelcontextprotocol/sdk` 1.32.2 -> 1.32.3 (in-range patch bump within its existing `^1.32.2` range; lockfile-only, no `package.json` change needed).
+- `npm outdated` still shows `typescript` (5.9.3 -> 7.1.2) and `@types/node` (22.20.8 -> 26.6.12) as majors outside their current ranges; neither was taken.
+- No open Dependabot PRs (PR #5 only adds `.github/dependabot.yml`, no dependency bump, and is left for the human to review/merge). GitHub Actions pins unchanged (already current, `v7`/`v4`/`v3`).
+- Left for human: `typescript` 5.9.3 -> 7.1.2 and `@types/node` 22.x -> 26.x majors; Dependabot PR #5 (`chore: weekly Dependabot updates (npm + GitHub Actions)`, adds dependabot.yml config, no code change).
+
 ## [0.2.0] - 2026-11-11
 
 ### Security
